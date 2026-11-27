@@ -1,0 +1,20 @@
+
+[true labels] discordant pairs by source (EffNet-only correct / Swin-only correct)
+   VarroaDataset  n=3446  effnet-only 443  swin-only 570  exact p=7.4e-05
+   BeeImage       n=1352  effnet-only 20   swin-only 6    exact p=0.0094
+   web            n=1026  effnet-only 13   swin-only 19   exact p=0.38
+     non-Varroa abdomen of abnormal be   effnet-only 1    swin-only 6   
+     non-Varroa discolored body (honey   effnet-only 1    swin-only 0   
+     non-Varroa external parasite        effnet-only 4    swin-only 4   
+     non-Varroa healthy honey bee phot   effnet-only 20   swin-only 9   
+     non-Varroa honey bee deformed win   effnet-only 7    swin-only 6   
+
+[fix labels] discordant pairs by source (EffNet-only correct / Swin-only correct)
+   VarroaDataset  n=3446  effnet-only 379  swin-only 623  exact p=1.2e-14
+   BeeImage       n=1352  effnet-only 20   swin-only 6    exact p=0.0094
+   web            n=1026  effnet-only 13   swin-only 19   exact p=0.38
+     non-Varroa abdomen of abnormal be   effnet-only 1    swin-only 6   
+     non-Varroa discolored body (honey   effnet-only 1    swin-only 0   
+     non-Varroa external parasite        effnet-only 4    swin-only 4   
+     non-Varroa healthy honey bee phot   effnet-only 20   swin-only 9   
+     non-Varroa honey bee deformed win   effnet-only 7    swin-only 6   

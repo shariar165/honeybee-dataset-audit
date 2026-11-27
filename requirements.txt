@@ -1,0 +1,12 @@
+# Analysis scripts (analysis/), tested with these versions.
+# scikit-learn must be >= 1.8 for analysis/probes.py; the training runs used an older version (see README).
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+opencv-python==5.0.0
+pillow==12.3.0
+matplotlib==3.11.2
+
+# Preprocessing and training (pipeline/) ran on Google Colab with its default packages
+# (scikit-learn < 1.8) plus: torch, torchvision, rembg, onnxruntime, tqdm

@@ -1,0 +1,828 @@
+{
+ "effnet_random": {
+  "n": 5824,
+  "orig": {
+   "acc": 0.9867788461538461,
+   "bal": 0.8246079807315162,
+   "f1": 0.8314131931062934
+  },
+  "orig_recall": {
+   "abdomen of abnormal bees": 0.475,
+   "discolored body (honey bee)": 0.7755102040816326,
+   "external parasite": 0.9957155098543273,
+   "healthy honey bee photo": 0.9951573849878934,
+   "honey bee deformed wing": 0.8816568047337278
+  },
+  "fix": {
+   "acc": 0.5860233516483516,
+   "bal": 0.7174411204594701,
+   "f1": 0.659410679892621
+  },
+  "fix_recall": {
+   "abdomen of abnormal bees": 0.475,
+   "discolored body (honey bee)": 0.7755102040816326,
+   "external parasite": 0.9879931389365352,
+   "healthy honey bee photo": 0.46704545454545454,
+   "honey bee deformed wing": 0.8816568047337278
+  },
+  "fix_n": {
+   "healthy honey bee photo": 4400,
+   "external parasite": 1166,
+   "honey bee deformed wing": 169,
+   "discolored body (honey bee)": 49,
+   "abdomen of abnormal bees": 40
+  },
+  "fix_bal_ci": [
+   0.6788449007879164,
+   0.7567107801289961
+  ],
+  "orig_bal_ci": [
+   0.7830234580509438,
+   0.864076004656774
+  ],
+  "fix_acc_ci": [
+   0.5733173076923077,
+   0.5987336881868132
+  ],
+  "parasite_precision_orig": 0.9977103606182026,
+  "parasite_precision_fix": 0.3297080709788208,
+  "n_pred_parasite": 3494,
+  "varroa": {
+   "a": 1110,
+   "b": 1,
+   "c": 2334,
+   "d": 1,
+   "sens": 0.9990999099909991,
+   "sens_ci": [
+    0.994919054047982,
+    0.9998410984256969
+   ],
+   "fa": 0.9995717344753747,
+   "fa_ci": [
+    0.9975779547387641,
+    0.999924398562973
+   ],
+   "bal": 0.4997640877578122,
+   "or_": [
+    0.4755784061696658,
+    0.029717976697713342,
+    7.610707240115802
+   ],
+   "fisher_p": 0.5409254287800922,
+   "pred_dist_inf": {
+    "external parasite": 1110,
+    "healthy honey bee photo": 1
+   },
+   "pred_dist_healthy": {
+    "external parasite": 2334,
+    "abdomen of abnormal bees": 1
+   },
+   "label1_rate": 0.9988304093567252,
+   "label3_rate": 1.0,
+   "bal_ci": [
+    0.49864739959894927,
+    0.5006432315984203
+   ],
+   "per_video": {
+    "2017-08-28_09-30-00-1_500_dirty_glass": {
+     "table": [
+      2,
+      0,
+      3,
+      0
+     ],
+     "sens": 1.0,
+     "fa": 1.0,
+     "or_": 0.7142857142857143
+    },
+    "2017-08-30_15-42-59": {
+     "table": [
+      131,
+      0,
+      673,
+      0
+     ],
+     "sens": 1.0,
+     "fa": 1.0,
+     "or_": 0.19524870081662954
+    },
+    "2017-09-20_19-24-55": {
+     "table": [
+      977,
+      1,
+      1658,
+      1
+     ],
+     "sens": 0.9989775051124744,
+     "fa": 0.9993972272453285,
+     "or_": 0.5892641737032569
+    }
+   },
+   "mh_or": 0.5892641737032569
+  },
+  "web_parasite": {
+   "n": 55,
+   "recall": 0.7636363636363637,
+   "ci": [
+    0.6365138127856039,
+    0.8563347841254251
+   ]
+  }
+ },
+ "effnet_group": {
+  "n": 5824,
+  "orig": {
+   "acc": 0.5911744505494505,
+   "bal": 0.670153350682622,
+   "f1": 0.47138449409886796
+  },
+  "orig_recall": {
+   "abdomen of abnormal bees": 0.275,
+   "discolored body (honey bee)": 0.8571428571428571,
+   "external parasite": 0.34218794630105687,
+   "healthy honey bee photo": 0.988861985472155,
+   "honey bee deformed wing": 0.8875739644970414
+  },
+  "fix": {
+   "acc": 0.609375,
+   "bal": 0.639872180794532,
+   "f1": 0.46344843847798645
+  },
+  "fix_recall": {
+   "abdomen of abnormal bees": 0.275,
+   "discolored body (honey bee)": 0.8571428571428571,
+   "external parasite": 0.5703259005145798,
+   "healthy honey bee photo": 0.6093181818181819,
+   "honey bee deformed wing": 0.8875739644970414
+  },
+  "fix_n": {
+   "healthy honey bee photo": 4400,
+   "external parasite": 1166,
+   "honey bee deformed wing": 169,
+   "discolored body (honey bee)": 49,
+   "abdomen of abnormal bees": 40
+  },
+  "fix_bal_ci": [
+   0.6028813387601073,
+   0.6749320215636738
+  ],
+  "orig_bal_ci": [
+   0.6346386360070724,
+   0.7045031814045355
+  ],
+  "fix_acc_ci": [
+   0.5964929601648351,
+   0.6219093406593407
+  ],
+  "parasite_precision_orig": 0.9868204283360791,
+  "parasite_precision_fix": 0.5477759472817133,
+  "n_pred_parasite": 1214,
+  "varroa": {
+   "a": 627,
+   "b": 484,
+   "c": 533,
+   "d": 1802,
+   "sens": 0.5643564356435643,
+   "sens_ci": [
+    0.5350271998725071,
+    0.5932421435032691
+   ],
+   "fa": 0.22826552462526767,
+   "fa_ci": [
+    0.21169578593679092,
+    0.24572792330457036
+   ],
+   "bal": 0.6680454555091484,
+   "or_": [
+    4.379754391949514,
+    3.75846495065692,
+    5.103745488021194
+   ],
+   "fisher_p": 8.861017108047261e-83,
+   "pred_dist_inf": {
+    "external parasite": 627,
+    "honey bee deformed wing": 309,
+    "healthy honey bee photo": 156,
+    "abdomen of abnormal bees": 19
+   },
+   "pred_dist_healthy": {
+    "honey bee deformed wing": 1002,
+    "healthy honey bee photo": 639,
+    "external parasite": 533,
+    "abdomen of abnormal bees": 146,
+    "discolored body (honey bee)": 15
+   },
+   "label1_rate": 0.591812865497076,
+   "label3_rate": 0.47265625,
+   "bal_ci": [
+    0.6521691378707227,
+    0.6853171429385041
+   ],
+   "per_video": {
+    "2017-08-28_09-30-00-1_500_dirty_glass": {
+     "table": [
+      0,
+      2,
+      1,
+      2
+     ],
+     "sens": 0.0,
+     "fa": 0.3333333333333333,
+     "or_": 0.3333333333333333
+    },
+    "2017-08-30_15-42-59": {
+     "table": [
+      76,
+      55,
+      252,
+      421
+     ],
+     "sens": 0.5801526717557252,
+     "fa": 0.37444279346210996,
+     "or_": 2.3085137085137086
+    },
+    "2017-09-20_19-24-55": {
+     "table": [
+      551,
+      427,
+      280,
+      1379
+     ],
+     "sens": 0.5633946830265849,
+     "fa": 0.16877637130801687,
+     "or_": 6.355210772833724
+    }
+   },
+   "mh_or": 5.240442084593743
+  },
+  "web_parasite": {
+   "n": 55,
+   "recall": 0.6909090909090909,
+   "ci": [
+    0.5597116084861727,
+    0.7971787547942276
+   ]
+  }
+ },
+ "effnet_cbfocal_group": {
+  "n": 5824,
+  "orig": {
+   "acc": 0.5661057692307693,
+   "bal": 0.6725335731664719,
+   "f1": 0.4731203827658999
+  },
+  "orig_recall": {
+   "abdomen of abnormal bees": 0.425,
+   "discolored body (honey bee)": 0.7959183673469388,
+   "external parasite": 0.30991145387032276,
+   "healthy honey bee photo": 0.9738498789346247,
+   "honey bee deformed wing": 0.8579881656804734
+  },
+  "fix": {
+   "acc": 0.5157967032967034,
+   "bal": 0.6098825072915888,
+   "f1": 0.42617323496259407
+  },
+  "fix_recall": {
+   "abdomen of abnormal bees": 0.425,
+   "discolored body (honey bee)": 0.7959183673469388,
+   "external parasite": 0.45368782161234994,
+   "healthy honey bee photo": 0.5168181818181818,
+   "honey bee deformed wing": 0.8579881656804734
+  },
+  "fix_n": {
+   "healthy honey bee photo": 4400,
+   "external parasite": 1166,
+   "honey bee deformed wing": 169,
+   "discolored body (honey bee)": 49,
+   "abdomen of abnormal bees": 40
+  },
+  "fix_bal_ci": [
+   0.5664369455436858,
+   0.6485111527175372
+  ],
+  "orig_bal_ci": [
+   0.6313537382268052,
+   0.7122918888761726
+  ],
+  "fix_acc_ci": [
+   0.5029189560439561,
+   0.5288461538461539
+  ],
+  "parasite_precision_orig": 0.989963503649635,
+  "parasite_precision_fix": 0.48266423357664234,
+  "n_pred_parasite": 1096,
+  "varroa": {
+   "a": 502,
+   "b": 609,
+   "c": 556,
+   "d": 1779,
+   "sens": 0.45184518451845185,
+   "sens_ci": [
+    0.4227963182926377,
+    0.4812259212793338
+   ],
+   "fa": 0.23811563169164882,
+   "fa_ci": [
+    0.22127830328181342,
+    0.2558132620469374
+   ],
+   "bal": 0.6068647764134015,
+   "or_": [
+    2.6374703193110536,
+    2.266112542048273,
+    3.0696841203478793
+   ],
+   "fisher_p": 6.075552723020792e-36,
+   "pred_dist_inf": {
+    "external parasite": 502,
+    "honey bee deformed wing": 499,
+    "healthy honey bee photo": 109,
+    "abdomen of abnormal bees": 1
+   },
+   "pred_dist_healthy": {
+    "honey bee deformed wing": 1462,
+    "external parasite": 556,
+    "healthy honey bee photo": 263,
+    "discolored body (honey bee)": 42,
+    "abdomen of abnormal bees": 12
+   },
+   "label1_rate": 0.447953216374269,
+   "label3_rate": 0.46484375,
+   "bal_ci": [
+    0.5895730938500179,
+    0.6238080836033847
+   ],
+   "per_video": {
+    "2017-08-28_09-30-00-1_500_dirty_glass": {
+     "table": [
+      1,
+      1,
+      3,
+      0
+     ],
+     "sens": 0.5,
+     "fa": 1.0,
+     "or_": 0.14285714285714285
+    },
+    "2017-08-30_15-42-59": {
+     "table": [
+      51,
+      80,
+      278,
+      395
+     ],
+     "sens": 0.3893129770992366,
+     "fa": 0.413075780089153,
+     "or_": 0.9058003597122302
+    },
+    "2017-09-20_19-24-55": {
+     "table": [
+      450,
+      528,
+      275,
+      1384
+     ],
+     "sens": 0.4601226993865031,
+     "fa": 0.16576250753465943,
+     "or_": 4.289256198347108
+    }
+   },
+   "mh_or": 3.157881813591468
+  },
+  "web_parasite": {
+   "n": 55,
+   "recall": 0.4909090909090909,
+   "ci": [
+    0.36376560487101584,
+    0.6192396159251554
+   ]
+  }
+ },
+ "effnet_focal_minaug_group": {
+  "n": 5824,
+  "orig": {
+   "acc": 0.4572458791208791,
+   "bal": 0.5580414781190012,
+   "f1": 0.44546115489319266
+  },
+  "orig_recall": {
+   "abdomen of abnormal bees": 0.25,
+   "discolored body (honey bee)": 0.7142857142857143,
+   "external parasite": 0.12710654098828905,
+   "healthy honey bee photo": 0.9946731234866828,
+   "honey bee deformed wing": 0.7041420118343196
+  },
+  "fix": {
+   "acc": 0.6823489010989011,
+   "bal": 0.5299385469392727,
+   "f1": 0.4830089083382901
+  },
+  "fix_recall": {
+   "abdomen of abnormal bees": 0.25,
+   "discolored body (honey bee)": 0.7142857142857143,
+   "external parasite": 0.1569468267581475,
+   "healthy honey bee photo": 0.8243181818181818,
+   "honey bee deformed wing": 0.7041420118343196
+  },
+  "fix_n": {
+   "healthy honey bee photo": 4400,
+   "external parasite": 1166,
+   "honey bee deformed wing": 169,
+   "discolored body (honey bee)": 49,
+   "abdomen of abnormal bees": 40
+  },
+  "fix_bal_ci": [
+   0.4906093710865934,
+   0.5724015669427667
+  ],
+  "orig_bal_ci": [
+   0.5199744507052841,
+   0.5993905891436572
+  ],
+  "fix_acc_ci": [
+   0.6705013736263736,
+   0.6943681318681318
+  ],
+  "parasite_precision_orig": 0.9251559251559252,
+  "parasite_precision_fix": 0.3804573804573805,
+  "n_pred_parasite": 481,
+  "varroa": {
+   "a": 141,
+   "b": 970,
+   "c": 262,
+   "d": 2073,
+   "sens": 0.1269126912691269,
+   "sens_ci": [
+    0.10861577241407652,
+    0.14778083137250628
+   ],
+   "fa": 0.11220556745182013,
+   "fa_ci": [
+    0.10003524992344545,
+    0.1256498071578037
+   ],
+   "bal": 0.5073535619086534,
+   "or_": [
+    1.1501259148500826,
+    0.924426978499485,
+    1.4309292683743073
+   ],
+   "fisher_p": 0.21248857220316678,
+   "pred_dist_inf": {
+    "healthy honey bee photo": 736,
+    "honey bee deformed wing": 233,
+    "external parasite": 141,
+    "abdomen of abnormal bees": 1
+   },
+   "pred_dist_healthy": {
+    "healthy honey bee photo": 1573,
+    "honey bee deformed wing": 496,
+    "external parasite": 262,
+    "discolored body (honey bee)": 3,
+    "abdomen of abnormal bees": 1
+   },
+   "label1_rate": 0.13450292397660818,
+   "label3_rate": 0.1015625,
+   "bal_ci": [
+    0.4951392170979668,
+    0.5190038447966272
+   ],
+   "per_video": {
+    "2017-08-28_09-30-00-1_500_dirty_glass": {
+     "table": [
+      0,
+      2,
+      3,
+      0
+     ],
+     "sens": 0.0,
+     "fa": 1.0,
+     "or_": 0.02857142857142857
+    },
+    "2017-08-30_15-42-59": {
+     "table": [
+      34,
+      97,
+      203,
+      470
+     ],
+     "sens": 0.2595419847328244,
+     "fa": 0.3016344725111441,
+     "or_": 0.8115382662129907
+    },
+    "2017-09-20_19-24-55": {
+     "table": [
+      107,
+      871,
+      56,
+      1603
+     ],
+     "sens": 0.10940695296523517,
+     "fa": 0.03375527426160337,
+     "or_": 3.51650401836969
+    }
+   },
+   "mh_or": 1.9754227377907378
+  },
+  "web_parasite": {
+   "n": 55,
+   "recall": 0.7636363636363637,
+   "ci": [
+    0.6365138127856039,
+    0.8563347841254251
+   ]
+  }
+ },
+ "resnet50_group": {
+  "n": 5824,
+  "orig": {
+   "acc": 0.6031936813186813,
+   "bal": 0.6655918830166595,
+   "f1": 0.5178155026716501
+  },
+  "orig_recall": {
+   "abdomen of abnormal bees": 0.4,
+   "discolored body (honey bee)": 0.7959183673469388,
+   "external parasite": 0.3656098257640674,
+   "healthy honey bee photo": 0.9912832929782083,
+   "honey bee deformed wing": 0.7751479289940828
+  },
+  "fix": {
+   "acc": 0.6868131868131868,
+   "bal": 0.6301086280503656,
+   "f1": 0.514501399439306
+  },
+  "fix_recall": {
+   "abdomen of abnormal bees": 0.4,
+   "discolored body (honey bee)": 0.7959183673469388,
+   "external parasite": 0.42538593481989706,
+   "healthy honey bee photo": 0.7540909090909091,
+   "honey bee deformed wing": 0.7751479289940828
+  },
+  "fix_n": {
+   "healthy honey bee photo": 4400,
+   "external parasite": 1166,
+   "honey bee deformed wing": 169,
+   "discolored body (honey bee)": 49,
+   "abdomen of abnormal bees": 40
+  },
+  "fix_bal_ci": [
+   0.5900262385705591,
+   0.6705774357851049
+  ],
+  "orig_bal_ci": [
+   0.6261217457676044,
+   0.7052600853970095
+  ],
+  "fix_acc_ci": [
+   0.6749656593406593,
+   0.6981456043956044
+  ],
+  "parasite_precision_orig": 0.9868928296067849,
+  "parasite_precision_fix": 0.38242097147262916,
+  "n_pred_parasite": 1297,
+  "varroa": {
+   "a": 462,
+   "b": 649,
+   "c": 784,
+   "d": 1551,
+   "sens": 0.4158415841584158,
+   "sens_ci": [
+    0.3871981092177516,
+    0.44506505713700223
+   ],
+   "fa": 0.33576017130620983,
+   "fa_ci": [
+    0.316888444273612,
+    0.35517143357360953
+   ],
+   "bal": 0.540040706426103,
+   "or_": [
+    1.4082929782082325,
+    1.2157614780987775,
+    1.6313143229148077
+   ],
+   "fisher_p": 6.251187456987512e-06,
+   "pred_dist_inf": {
+    "healthy honey bee photo": 608,
+    "external parasite": 462,
+    "honey bee deformed wing": 25,
+    "abdomen of abnormal bees": 16
+   },
+   "pred_dist_healthy": {
+    "healthy honey bee photo": 1271,
+    "external parasite": 784,
+    "honey bee deformed wing": 163,
+    "abdomen of abnormal bees": 113,
+    "discolored body (honey bee)": 4
+   },
+   "label1_rate": 0.4678362573099415,
+   "label3_rate": 0.2421875,
+   "bal_ci": [
+    0.5230244013141622,
+    0.5567974318128819
+   ],
+   "per_video": {
+    "2017-08-28_09-30-00-1_500_dirty_glass": {
+     "table": [
+      1,
+      1,
+      1,
+      2
+     ],
+     "sens": 0.5,
+     "fa": 0.3333333333333333,
+     "or_": 2.0
+    },
+    "2017-08-30_15-42-59": {
+     "table": [
+      55,
+      76,
+      301,
+      372
+     ],
+     "sens": 0.4198473282442748,
+     "fa": 0.4472511144130758,
+     "or_": 0.8943871306172407
+    },
+    "2017-09-20_19-24-55": {
+     "table": [
+      406,
+      572,
+      482,
+      1177
+     ],
+     "sens": 0.41513292433537835,
+     "fa": 0.29053646775165765,
+     "or_": 1.7332428981806576
+    }
+   },
+   "mh_or": 1.5537927745444955
+  },
+  "web_parasite": {
+   "n": 55,
+   "recall": 0.6181818181818182,
+   "ci": [
+    0.4860897928239239,
+    0.7348423368258477
+   ]
+  }
+ },
+ "swin_group": {
+  "n": 5824,
+  "orig": {
+   "acc": 0.6116071428571429,
+   "bal": 0.6960779807542404,
+   "f1": 0.5022172492658321
+  },
+  "orig_recall": {
+   "abdomen of abnormal bees": 0.4,
+   "discolored body (honey bee)": 0.8367346938775511,
+   "external parasite": 0.37846329620108543,
+   "healthy honey bee photo": 0.9835351089588378,
+   "honey bee deformed wing": 0.8816568047337278
+  },
+  "fix": {
+   "acc": 0.649896978021978,
+   "bal": 0.6712066016090483,
+   "f1": 0.49880679274596373
+  },
+  "fix_recall": {
+   "abdomen of abnormal bees": 0.4,
+   "discolored body (honey bee)": 0.8367346938775511,
+   "external parasite": 0.5771869639794168,
+   "healthy honey bee photo": 0.6604545454545454,
+   "honey bee deformed wing": 0.8816568047337278
+  },
+  "fix_n": {
+   "healthy honey bee photo": 4400,
+   "external parasite": 1166,
+   "honey bee deformed wing": 169,
+   "discolored body (honey bee)": 49,
+   "abdomen of abnormal bees": 40
+  },
+  "fix_bal_ci": [
+   0.6331152341501394,
+   0.7084712856231457
+  ],
+  "orig_bal_ci": [
+   0.6608794599893097,
+   0.7329948510634787
+  ],
+  "fix_acc_ci": [
+   0.6373626373626373,
+   0.6622596153846154
+  ],
+  "parasite_precision_orig": 0.9865971705137752,
+  "parasite_precision_fix": 0.5011169024571854,
+  "n_pred_parasite": 1343,
+  "varroa": {
+   "a": 635,
+   "b": 476,
+   "c": 652,
+   "d": 1683,
+   "sens": 0.5715571557155715,
+   "sens_ci": [
+    0.5422608949097734,
+    0.6003602631094465
+   ],
+   "fa": 0.2792291220556745,
+   "fa_ci": [
+    0.26140642117294133,
+    0.2977770652162183
+   ],
+   "bal": 0.6461640168299485,
+   "or_": [
+    3.44352541630149,
+    2.9659007596032896,
+    3.9980661032975444
+   ],
+   "fisher_p": 9.392726708529769e-61,
+   "pred_dist_inf": {
+    "external parasite": 635,
+    "healthy honey bee photo": 276,
+    "honey bee deformed wing": 126,
+    "abdomen of abnormal bees": 74
+   },
+   "pred_dist_healthy": {
+    "healthy honey bee photo": 875,
+    "honey bee deformed wing": 677,
+    "external parasite": 652,
+    "abdomen of abnormal bees": 129,
+    "discolored body (honey bee)": 2
+   },
+   "label1_rate": 0.5941520467836258,
+   "label3_rate": 0.49609375,
+   "bal_ci": [
+    0.6284976332707981,
+    0.663013294672064
+   ],
+   "per_video": {
+    "2017-08-28_09-30-00-1_500_dirty_glass": {
+     "table": [
+      1,
+      1,
+      1,
+      2
+     ],
+     "sens": 0.5,
+     "fa": 0.3333333333333333,
+     "or_": 2.0
+    },
+    "2017-08-30_15-42-59": {
+     "table": [
+      62,
+      69,
+      297,
+      376
+     ],
+     "sens": 0.4732824427480916,
+     "fa": 0.4413075780089153,
+     "or_": 1.1375591665446738
+    },
+    "2017-09-20_19-24-55": {
+     "table": [
+      572,
+      406,
+      354,
+      1305
+     ],
+     "sens": 0.5848670756646217,
+     "fa": 0.21338155515370705,
+     "or_": 5.193704600484262
+    }
+   },
+   "mh_or": 3.9012409019776433
+  },
+  "web_parasite": {
+   "n": 55,
+   "recall": 0.6909090909090909,
+   "ci": [
+    0.5597116084861727,
+    0.7971787547942276
+   ]
+  }
+ },
+ "mcnemar_random_vs_group": {
+  "only_first": 2319,
+  "only_second": 15,
+  "chi2": 2272.4117395029994,
+  "p": 0.0,
+  "p_exact": 0.0
+ },
+ "mcnemar_effnet_vs_swin_group": {
+  "only_first": 476,
+  "only_second": 595,
+  "chi2": 13.00093370681606,
+  "p": 0.0003113356931580044,
+  "p_exact": 0.0003073056264690897
+ },
+ "mcnemar_effnet_vs_swin_group_fix": {
+  "only_first": 412,
+  "only_second": 648,
+  "chi2": 52.09905660377358,
+  "p": 5.27702756456005e-13,
+  "p_exact": 4.2456394416643244e-13
+ }
+}

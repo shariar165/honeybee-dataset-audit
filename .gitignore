@@ -1,0 +1,8 @@
+# images are not distributed
+images/
+*.jpg
+*.jpeg
+*.png
+!figures/*.png
+*.zip
+__pycache__/

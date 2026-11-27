@@ -1,0 +1,396 @@
+[i] device: cuda | QUICK=False | folds=5 | epochs=12
+
+[1] pre-augmented copies removed
+    class                            kept  dropped aug
+    abdomen of abnormal bees           40          328
+    discolored body (honey bee)        49          404
+    external parasite                3501          628
+    healthy honey bee photo          2065          371
+    honey bee deformed wing           169         1326
+    total originals: 5824
+
+[2] groups loaded from cache
+
+======================================================================
+[effnet_ce_random] model=effnetv2s loss=ce split=random
+======================================================================
+   fold 0: cached
+   fold 1: cached
+   fold 2: cached
+   fold 3: cached
+   fold 4: cached
+
+======================================================================
+FINAL TABLE (mean ± std over folds; recall = pooled out-of-fold)
+======================================================================
+| Config | Model | Loss | Split | Accuracy | Balanced acc | Macro-F1 | R: abdomen of abn | R: discolored bod | R: external paras | R: healthy honey  | R: honey bee defo |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| effnet_ce_random | effnetv2s | ce | random | 98.68 ± 0.23 | 82.50 ± 1.53 | 83.26 ± 2.81 | 0.475 | 0.776 | 0.996 | 0.995 | 0.882 |
+
+saved -> /content/drive/MyDrive/bee_final/summary.md | summary.csv | cm_*.png | oof_*.csv
+
+======================================================================
+[effnet_ce] model=effnetv2s loss=ce split=group
+======================================================================
+   fold 0: cached
+   fold 1: cached
+   fold 2: cached
+   fold 3: cached
+   fold 4: cached
+
+======================================================================
+FINAL TABLE (mean ± std over folds; recall = pooled out-of-fold)
+======================================================================
+| Config | Model | Loss | Split | Accuracy | Balanced acc | Macro-F1 | R: abdomen of abn | R: discolored bod | R: external paras | R: healthy honey  | R: honey bee defo |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| effnet_ce_random | effnetv2s | ce | random | 98.68 ± 0.23 | 82.50 ± 1.53 | 83.26 ± 2.81 | 0.475 | 0.776 | 0.996 | 0.995 | 0.882 |
+| effnet_ce | effnetv2s | ce | group | 80.28 ± 22.55 | 64.08 ± 7.56 | 58.25 ± 20.00 | 0.275 | 0.857 | 0.342 | 0.989 | 0.888 |
+
+saved -> /content/drive/MyDrive/bee_final/summary.md | summary.csv | cm_*.png | oof_*.csv
+
+======================================================================
+[effnet_cbfocal] model=effnetv2s loss=cb_focal split=group
+======================================================================
+   fold 0: cached
+   fold 1: train [32, 37, 3479, 2047, 115] | test [8, 12, 22, 18, 54]
+Downloading: "https://download.pytorch.org/models/efficientnet_v2_s-dd5fe13b.pth" to /root/.cache/torch/hub/checkpoints/efficientnet_v2_s-dd5fe13b.pth
+100%|██████████| 82.7M/82.7M [00:00<00:00, 182MB/s]
+      [effnet_cbfocal f1] ep 01/12 loss 0.0661
+      [effnet_cbfocal f1] ep 02/12 loss 0.0327
+      [effnet_cbfocal f1] ep 03/12 loss 0.0265
+      [effnet_cbfocal f1] ep 04/12 loss 0.0171
+      [effnet_cbfocal f1] ep 05/12 loss 0.0153
+      [effnet_cbfocal f1] ep 06/12 loss 0.0064
+      [effnet_cbfocal f1] ep 07/12 loss 0.0052
+      [effnet_cbfocal f1] ep 08/12 loss 0.0030
+      [effnet_cbfocal f1] ep 09/12 loss 0.0012
+      [effnet_cbfocal f1] ep 10/12 loss 0.0012
+      [effnet_cbfocal f1] ep 11/12 loss 0.0007
+      [effnet_cbfocal f1] ep 12/12 loss 0.0014
+   fold 1: acc 0.7018 | bal_acc 0.6429 | macro_f1 0.6251
+   fold 2: train [23, 34, 3491, 1855, 124] | test [17, 15, 10, 210, 45]
+      [effnet_cbfocal f2] ep 01/12 loss 0.0582
+      [effnet_cbfocal f2] ep 02/12 loss 0.0320
+      [effnet_cbfocal f2] ep 03/12 loss 0.0233
+      [effnet_cbfocal f2] ep 04/12 loss 0.0173
+      [effnet_cbfocal f2] ep 05/12 loss 0.0098
+      [effnet_cbfocal f2] ep 06/12 loss 0.0071
+      [effnet_cbfocal f2] ep 07/12 loss 0.0033
+      [effnet_cbfocal f2] ep 08/12 loss 0.0038
+      [effnet_cbfocal f2] ep 09/12 loss 0.0011
+      [effnet_cbfocal f2] ep 10/12 loss 0.0010
+      [effnet_cbfocal f2] ep 11/12 loss 0.0006
+      [effnet_cbfocal f2] ep 12/12 loss 0.0008
+   fold 2: acc 0.9125 | bal_acc 0.7477 | macro_f1 0.7695
+   fold 3: train [38, 45, 3479, 1599, 127] | test [2, 4, 22, 466, 42]
+      [effnet_cbfocal f3] ep 01/12 loss 0.0810
+      [effnet_cbfocal f3] ep 02/12 loss 0.0420
+      [effnet_cbfocal f3] ep 03/12 loss 0.0310
+      [effnet_cbfocal f3] ep 04/12 loss 0.0166
+      [effnet_cbfocal f3] ep 05/12 loss 0.0161
+      [effnet_cbfocal f3] ep 06/12 loss 0.0073
+      [effnet_cbfocal f3] ep 07/12 loss 0.0056
+      [effnet_cbfocal f3] ep 08/12 loss 0.0053
+      [effnet_cbfocal f3] ep 09/12 loss 0.0031
+      [effnet_cbfocal f3] ep 10/12 loss 0.0008
+      [effnet_cbfocal f3] ep 11/12 loss 0.0021
+      [effnet_cbfocal f3] ep 12/12 loss 0.0008
+   fold 3: acc 0.9142 | bal_acc 0.7185 | macro_f1 0.6346
+   fold 4: train [29, 33, 3500, 902, 145] | test [11, 16, 1, 1163, 24]
+      [effnet_cbfocal f4] ep 01/12 loss 0.0751
+      [effnet_cbfocal f4] ep 02/12 loss 0.0404
+      [effnet_cbfocal f4] ep 03/12 loss 0.0334
+      [effnet_cbfocal f4] ep 04/12 loss 0.0200
+      [effnet_cbfocal f4] ep 05/12 loss 0.0138
+      [effnet_cbfocal f4] ep 06/12 loss 0.0113
+      [effnet_cbfocal f4] ep 07/12 loss 0.0059
+      [effnet_cbfocal f4] ep 08/12 loss 0.0032
+      [effnet_cbfocal f4] ep 09/12 loss 0.0022
+      [effnet_cbfocal f4] ep 10/12 loss 0.0015
+      [effnet_cbfocal f4] ep 11/12 loss 0.0010
+      [effnet_cbfocal f4] ep 12/12 loss 0.0017
+   fold 4: acc 0.9778 | bal_acc 0.6343 | macro_f1 0.6067
+
+======================================================================
+FINAL TABLE (mean ± std over folds; recall = pooled out-of-fold)
+======================================================================
+| Config | Model | Loss | Split | Accuracy | Balanced acc | Macro-F1 | R: abdomen of abn | R: discolored bod | R: external paras | R: healthy honey  | R: honey bee defo |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| effnet_ce_random | effnetv2s | ce | random | 98.68 ± 0.23 | 82.50 ± 1.53 | 83.26 ± 2.81 | 0.475 | 0.776 | 0.996 | 0.995 | 0.882 |
+| effnet_ce | effnetv2s | ce | group | 80.28 ± 22.55 | 64.08 ± 7.56 | 58.25 ± 20.00 | 0.275 | 0.857 | 0.342 | 0.989 | 0.888 |
+| effnet_cbfocal | effnetv2s | cb_focal | group | 77.05 ± 23.17 | 66.06 ± 6.66 | 57.34 ± 18.06 | 0.425 | 0.796 | 0.310 | 0.974 | 0.858 |
+
+saved -> /content/drive/MyDrive/bee_final/summary.md | summary.csv | cm_*.png | oof_*.csv
+
+======================================================================
+[effnet_focal_minaug] model=effnetv2s loss=focal_minaug split=group
+======================================================================
+   fold 0: train [38, 47, 55, 1857, 165] | test [2, 2, 3446, 208, 4]
+      [effnet_focal_minaug f0] ep 01/12 loss 0.6221
+      [effnet_focal_minaug f0] ep 02/12 loss 0.1566
+      [effnet_focal_minaug f0] ep 03/12 loss 0.1034
+      [effnet_focal_minaug f0] ep 04/12 loss 0.0768
+      [effnet_focal_minaug f0] ep 05/12 loss 0.0652
+      [effnet_focal_minaug f0] ep 06/12 loss 0.0431
+      [effnet_focal_minaug f0] ep 07/12 loss 0.0322
+      [effnet_focal_minaug f0] ep 08/12 loss 0.0313
+      [effnet_focal_minaug f0] ep 09/12 loss 0.0176
+      [effnet_focal_minaug f0] ep 10/12 loss 0.0140
+      [effnet_focal_minaug f0] ep 11/12 loss 0.0140
+      [effnet_focal_minaug f0] ep 12/12 loss 0.0120
+   fold 0: acc 0.1677 | bal_acc 0.4734 | macro_f1 0.2196
+   fold 1: train [32, 37, 3479, 2047, 115] | test [8, 12, 22, 18, 54]
+      [effnet_focal_minaug f1] ep 01/12 loss 0.3001
+      [effnet_focal_minaug f1] ep 02/12 loss 0.0660
+      [effnet_focal_minaug f1] ep 03/12 loss 0.0341
+      [effnet_focal_minaug f1] ep 04/12 loss 0.0239
+      [effnet_focal_minaug f1] ep 05/12 loss 0.0147
+      [effnet_focal_minaug f1] ep 06/12 loss 0.0087
+      [effnet_focal_minaug f1] ep 07/12 loss 0.0081
+      [effnet_focal_minaug f1] ep 08/12 loss 0.0056
+      [effnet_focal_minaug f1] ep 09/12 loss 0.0045
+      [effnet_focal_minaug f1] ep 10/12 loss 0.0033
+      [effnet_focal_minaug f1] ep 11/12 loss 0.0031
+      [effnet_focal_minaug f1] ep 12/12 loss 0.0025
+   fold 1: acc 0.7105 | bal_acc 0.6353 | macro_f1 0.6139
+   fold 2: train [23, 34, 3491, 1855, 124] | test [17, 15, 10, 210, 45]
+      [effnet_focal_minaug f2] ep 01/12 loss 0.3480
+      [effnet_focal_minaug f2] ep 02/12 loss 0.0554
+      [effnet_focal_minaug f2] ep 03/12 loss 0.0355
+      [effnet_focal_minaug f2] ep 04/12 loss 0.0230
+      [effnet_focal_minaug f2] ep 05/12 loss 0.0214
+      [effnet_focal_minaug f2] ep 06/12 loss 0.0108
+      [effnet_focal_minaug f2] ep 07/12 loss 0.0071
+      [effnet_focal_minaug f2] ep 08/12 loss 0.0100
+      [effnet_focal_minaug f2] ep 09/12 loss 0.0023
+      [effnet_focal_minaug f2] ep 10/12 loss 0.0048
+      [effnet_focal_minaug f2] ep 11/12 loss 0.0016
+      [effnet_focal_minaug f2] ep 12/12 loss 0.0022
+   fold 2: acc 0.8687 | bal_acc 0.6715 | macro_f1 0.6662
+   fold 3: train [38, 45, 3479, 1599, 127] | test [2, 4, 22, 466, 42]
+/tmp/ipykernel_1599/2030599002.py:347: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sch.step()
+      [effnet_focal_minaug f3] ep 01/12 loss 0.3585
+      [effnet_focal_minaug f3] ep 02/12 loss 0.0617
+      [effnet_focal_minaug f3] ep 03/12 loss 0.0395
+      [effnet_focal_minaug f3] ep 04/12 loss 0.0237
+      [effnet_focal_minaug f3] ep 05/12 loss 0.0206
+      [effnet_focal_minaug f3] ep 06/12 loss 0.0104
+      [effnet_focal_minaug f3] ep 07/12 loss 0.0074
+      [effnet_focal_minaug f3] ep 08/12 loss 0.0056
+      [effnet_focal_minaug f3] ep 09/12 loss 0.0038
+      [effnet_focal_minaug f3] ep 10/12 loss 0.0026
+      [effnet_focal_minaug f3] ep 11/12 loss 0.0025
+      [effnet_focal_minaug f3] ep 12/12 loss 0.0015
+   fold 3: acc 0.9515 | bal_acc 0.5953 | macro_f1 0.6192
+   fold 4: train [29, 33, 3500, 902, 145] | test [11, 16, 1, 1163, 24]
+      [effnet_focal_minaug f4] ep 01/12 loss 0.3509
+      [effnet_focal_minaug f4] ep 02/12 loss 0.0627
+      [effnet_focal_minaug f4] ep 03/12 loss 0.0440
+      [effnet_focal_minaug f4] ep 04/12 loss 0.0262
+      [effnet_focal_minaug f4] ep 05/12 loss 0.0250
+      [effnet_focal_minaug f4] ep 06/12 loss 0.0122
+      [effnet_focal_minaug f4] ep 07/12 loss 0.0099
+      [effnet_focal_minaug f4] ep 08/12 loss 0.0051
+      [effnet_focal_minaug f4] ep 09/12 loss 0.0061
+      [effnet_focal_minaug f4] ep 10/12 loss 0.0032
+      [effnet_focal_minaug f4] ep 11/12 loss 0.0038
+      [effnet_focal_minaug f4] ep 12/12 loss 0.0025
+   fold 4: acc 0.9877 | bal_acc 0.6004 | macro_f1 0.6471
+
+======================================================================
+FINAL TABLE (mean ± std over folds; recall = pooled out-of-fold)
+======================================================================
+| Config | Model | Loss | Split | Accuracy | Balanced acc | Macro-F1 | R: abdomen of abn | R: discolored bod | R: external paras | R: healthy honey  | R: honey bee defo |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| effnet_ce_random | effnetv2s | ce | random | 98.68 ± 0.23 | 82.50 ± 1.53 | 83.26 ± 2.81 | 0.475 | 0.776 | 0.996 | 0.995 | 0.882 |
+| effnet_ce | effnetv2s | ce | group | 80.28 ± 22.55 | 64.08 ± 7.56 | 58.25 ± 20.00 | 0.275 | 0.857 | 0.342 | 0.989 | 0.888 |
+| effnet_cbfocal | effnetv2s | cb_focal | group | 77.05 ± 23.17 | 66.06 ± 6.66 | 57.34 ± 18.06 | 0.425 | 0.796 | 0.310 | 0.974 | 0.858 |
+| effnet_focal_minaug | effnetv2s | focal_minaug | group | 73.72 ± 30.03 | 59.52 ± 6.68 | 55.32 ± 16.79 | 0.250 | 0.714 | 0.127 | 0.995 | 0.704 |
+
+saved -> /content/drive/MyDrive/bee_final/summary.md | summary.csv | cm_*.png | oof_*.csv
+
+======================================================================
+[resnet50_ce] model=resnet50 loss=ce split=group
+======================================================================
+   fold 0: train [38, 47, 55, 1857, 165] | test [2, 2, 3446, 208, 4]
+Downloading: "https://download.pytorch.org/models/resnet50-11ad3fa6.pth" to /root/.cache/torch/hub/checkpoints/resnet50-11ad3fa6.pth
+100%|██████████| 97.8M/97.8M [00:00<00:00, 176MB/s]
+      [resnet50_ce f0] ep 01/12 loss 0.8131
+      [resnet50_ce f0] ep 02/12 loss 0.2562
+      [resnet50_ce f0] ep 03/12 loss 0.1913
+      [resnet50_ce f0] ep 04/12 loss 0.1722
+      [resnet50_ce f0] ep 05/12 loss 0.1310
+      [resnet50_ce f0] ep 06/12 loss 0.0922
+      [resnet50_ce f0] ep 07/12 loss 0.0743
+      [resnet50_ce f0] ep 08/12 loss 0.0535
+      [resnet50_ce f0] ep 09/12 loss 0.0343
+      [resnet50_ce f0] ep 10/12 loss 0.0284
+      [resnet50_ce f0] ep 11/12 loss 0.0215
+      [resnet50_ce f0] ep 12/12 loss 0.0239
+   fold 0: acc 0.3976 | bal_acc 0.4223 | macro_f1 0.1889
+   fold 1: train [32, 37, 3479, 2047, 115] | test [8, 12, 22, 18, 54]
+      [resnet50_ce f1] ep 01/12 loss 0.4561
+      [resnet50_ce f1] ep 02/12 loss 0.1122
+      [resnet50_ce f1] ep 03/12 loss 0.0753
+      [resnet50_ce f1] ep 04/12 loss 0.0638
+      [resnet50_ce f1] ep 05/12 loss 0.0472
+      [resnet50_ce f1] ep 06/12 loss 0.0346
+      [resnet50_ce f1] ep 07/12 loss 0.0274
+      [resnet50_ce f1] ep 08/12 loss 0.0185
+      [resnet50_ce f1] ep 09/12 loss 0.0108
+      [resnet50_ce f1] ep 10/12 loss 0.0062
+      [resnet50_ce f1] ep 11/12 loss 0.0069
+      [resnet50_ce f1] ep 12/12 loss 0.0041
+   fold 1: acc 0.7105 | bal_acc 0.7197 | macro_f1 0.6696
+   fold 2: train [23, 34, 3491, 1855, 124] | test [17, 15, 10, 210, 45]
+      [resnet50_ce f2] ep 01/12 loss 0.4599
+      [resnet50_ce f2] ep 02/12 loss 0.1159
+      [resnet50_ce f2] ep 03/12 loss 0.0729
+      [resnet50_ce f2] ep 04/12 loss 0.0643
+      [resnet50_ce f2] ep 05/12 loss 0.0429
+      [resnet50_ce f2] ep 06/12 loss 0.0351
+      [resnet50_ce f2] ep 07/12 loss 0.0265
+      [resnet50_ce f2] ep 08/12 loss 0.0152
+      [resnet50_ce f2] ep 09/12 loss 0.0099
+      [resnet50_ce f2] ep 10/12 loss 0.0073
+      [resnet50_ce f2] ep 11/12 loss 0.0048
+      [resnet50_ce f2] ep 12/12 loss 0.0043
+   fold 2: acc 0.9125 | bal_acc 0.7322 | macro_f1 0.7596
+   fold 3: train [38, 45, 3479, 1599, 127] | test [2, 4, 22, 466, 42]
+      [resnet50_ce f3] ep 01/12 loss 0.4894
+      [resnet50_ce f3] ep 02/12 loss 0.1144
+      [resnet50_ce f3] ep 03/12 loss 0.0810
+      [resnet50_ce f3] ep 04/12 loss 0.0693
+      [resnet50_ce f3] ep 05/12 loss 0.0560
+      [resnet50_ce f3] ep 06/12 loss 0.0352
+      [resnet50_ce f3] ep 07/12 loss 0.0298
+      [resnet50_ce f3] ep 08/12 loss 0.0143
+      [resnet50_ce f3] ep 09/12 loss 0.0134
+      [resnet50_ce f3] ep 10/12 loss 0.0071
+      [resnet50_ce f3] ep 11/12 loss 0.0079
+      [resnet50_ce f3] ep 12/12 loss 0.0042
+   fold 3: acc 0.9478 | bal_acc 0.5275 | macro_f1 0.5466
+   fold 4: train [29, 33, 3500, 902, 145] | test [11, 16, 1, 1163, 24]
+      [resnet50_ce f4] ep 01/12 loss 0.5267
+      [resnet50_ce f4] ep 02/12 loss 0.1284
+      [resnet50_ce f4] ep 03/12 loss 0.0919
+      [resnet50_ce f4] ep 04/12 loss 0.0698
+      [resnet50_ce f4] ep 05/12 loss 0.0524
+      [resnet50_ce f4] ep 06/12 loss 0.0337
+      [resnet50_ce f4] ep 07/12 loss 0.0277
+      [resnet50_ce f4] ep 08/12 loss 0.0133
+      [resnet50_ce f4] ep 09/12 loss 0.0111
+      [resnet50_ce f4] ep 10/12 loss 0.0076
+      [resnet50_ce f4] ep 11/12 loss 0.0039
+      [resnet50_ce f4] ep 12/12 loss 0.0068
+   fold 4: acc 0.9852 | bal_acc 0.6457 | macro_f1 0.6501
+
+======================================================================
+FINAL TABLE (mean ± std over folds; recall = pooled out-of-fold)
+======================================================================
+| Config | Model | Loss | Split | Accuracy | Balanced acc | Macro-F1 | R: abdomen of abn | R: discolored bod | R: external paras | R: healthy honey  | R: honey bee defo |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| effnet_ce_random | effnetv2s | ce | random | 98.68 ± 0.23 | 82.50 ± 1.53 | 83.26 ± 2.81 | 0.475 | 0.776 | 0.996 | 0.995 | 0.882 |
+| effnet_ce | effnetv2s | ce | group | 80.28 ± 22.55 | 64.08 ± 7.56 | 58.25 ± 20.00 | 0.275 | 0.857 | 0.342 | 0.989 | 0.888 |
+| effnet_cbfocal | effnetv2s | cb_focal | group | 77.05 ± 23.17 | 66.06 ± 6.66 | 57.34 ± 18.06 | 0.425 | 0.796 | 0.310 | 0.974 | 0.858 |
+| effnet_focal_minaug | effnetv2s | focal_minaug | group | 73.72 ± 30.03 | 59.52 ± 6.68 | 55.32 ± 16.79 | 0.250 | 0.714 | 0.127 | 0.995 | 0.704 |
+| resnet50_ce | resnet50 | ce | group | 79.07 ± 21.83 | 60.95 ± 11.85 | 56.30 ± 19.89 | 0.400 | 0.796 | 0.366 | 0.991 | 0.775 |
+
+saved -> /content/drive/MyDrive/bee_final/summary.md | summary.csv | cm_*.png | oof_*.csv
+
+======================================================================
+[swin_t_ce] model=swin_t loss=ce split=group
+======================================================================
+   fold 0: train [38, 47, 55, 1857, 165] | test [2, 2, 3446, 208, 4]
+Downloading: "https://download.pytorch.org/models/swin_t-704ceda3.pth" to /root/.cache/torch/hub/checkpoints/swin_t-704ceda3.pth
+100%|██████████| 108M/108M [00:00<00:00, 191MB/s] 
+/tmp/ipykernel_1599/2030599002.py:347: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sch.step()
+      [swin_t_ce f0] ep 01/12 loss 0.6443
+      [swin_t_ce f0] ep 02/12 loss 0.2432
+      [swin_t_ce f0] ep 03/12 loss 0.1790
+      [swin_t_ce f0] ep 04/12 loss 0.1251
+      [swin_t_ce f0] ep 05/12 loss 0.0889
+      [swin_t_ce f0] ep 06/12 loss 0.0702
+      [swin_t_ce f0] ep 07/12 loss 0.0505
+      [swin_t_ce f0] ep 08/12 loss 0.0431
+      [swin_t_ce f0] ep 09/12 loss 0.0342
+      [swin_t_ce f0] ep 10/12 loss 0.0277
+      [swin_t_ce f0] ep 11/12 loss 0.0129
+      [swin_t_ce f0] ep 12/12 loss 0.0155
+   fold 0: acc 0.4091 | bal_acc 0.5237 | macro_f1 0.2297
+   fold 1: train [32, 37, 3479, 2047, 115] | test [8, 12, 22, 18, 54]
+      [swin_t_ce f1] ep 01/12 loss 0.3281
+      [swin_t_ce f1] ep 02/12 loss 0.0957
+      [swin_t_ce f1] ep 03/12 loss 0.0602
+      [swin_t_ce f1] ep 04/12 loss 0.0510
+      [swin_t_ce f1] ep 05/12 loss 0.0332
+      [swin_t_ce f1] ep 06/12 loss 0.0266
+      [swin_t_ce f1] ep 07/12 loss 0.0204
+      [swin_t_ce f1] ep 08/12 loss 0.0116
+      [swin_t_ce f1] ep 09/12 loss 0.0111
+      [swin_t_ce f1] ep 10/12 loss 0.0065
+      [swin_t_ce f1] ep 11/12 loss 0.0052
+      [swin_t_ce f1] ep 12/12 loss 0.0047
+   fold 1: acc 0.8070 | bal_acc 0.7026 | macro_f1 0.7256
+   fold 2: train [23, 34, 3491, 1855, 124] | test [17, 15, 10, 210, 45]
+/tmp/ipykernel_1599/2030599002.py:347: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sch.step()
+      [swin_t_ce f2] ep 01/12 loss 0.3451
+      [swin_t_ce f2] ep 02/12 loss 0.0878
+      [swin_t_ce f2] ep 03/12 loss 0.0692
+      [swin_t_ce f2] ep 04/12 loss 0.0532
+      [swin_t_ce f2] ep 05/12 loss 0.0320
+      [swin_t_ce f2] ep 06/12 loss 0.0246
+      [swin_t_ce f2] ep 07/12 loss 0.0173
+      [swin_t_ce f2] ep 08/12 loss 0.0145
+      [swin_t_ce f2] ep 09/12 loss 0.0128
+      [swin_t_ce f2] ep 10/12 loss 0.0074
+      [swin_t_ce f2] ep 11/12 loss 0.0050
+      [swin_t_ce f2] ep 12/12 loss 0.0066
+   fold 2: acc 0.9259 | bal_acc 0.7782 | macro_f1 0.7816
+   fold 3: train [38, 45, 3479, 1599, 127] | test [2, 4, 22, 466, 42]
+      [swin_t_ce f3] ep 01/12 loss 0.3577
+      [swin_t_ce f3] ep 02/12 loss 0.0967
+      [swin_t_ce f3] ep 03/12 loss 0.0627
+      [swin_t_ce f3] ep 04/12 loss 0.0465
+      [swin_t_ce f3] ep 05/12 loss 0.0358
+      [swin_t_ce f3] ep 06/12 loss 0.0274
+      [swin_t_ce f3] ep 07/12 loss 0.0113
+      [swin_t_ce f3] ep 08/12 loss 0.0095
+      [swin_t_ce f3] ep 09/12 loss 0.0103
+      [swin_t_ce f3] ep 10/12 loss 0.0044
+      [swin_t_ce f3] ep 11/12 loss 0.0048
+      [swin_t_ce f3] ep 12/12 loss 0.0035
+   fold 3: acc 0.9403 | bal_acc 0.7226 | macro_f1 0.6707
+   fold 4: train [29, 33, 3500, 902, 145] | test [11, 16, 1, 1163, 24]
+/tmp/ipykernel_1599/2030599002.py:347: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  sch.step()
+      [swin_t_ce f4] ep 01/12 loss 0.4076
+      [swin_t_ce f4] ep 02/12 loss 0.1055
+      [swin_t_ce f4] ep 03/12 loss 0.0689
+      [swin_t_ce f4] ep 04/12 loss 0.0460
+      [swin_t_ce f4] ep 05/12 loss 0.0322
+      [swin_t_ce f4] ep 06/12 loss 0.0313
+      [swin_t_ce f4] ep 07/12 loss 0.0226
+      [swin_t_ce f4] ep 08/12 loss 0.0135
+      [swin_t_ce f4] ep 09/12 loss 0.0074
+      [swin_t_ce f4] ep 10/12 loss 0.0059
+      [swin_t_ce f4] ep 11/12 loss 0.0054
+      [swin_t_ce f4] ep 12/12 loss 0.0042
+   fold 4: acc 0.9819 | bal_acc 0.6394 | macro_f1 0.6419
+
+======================================================================
+FINAL TABLE (mean ± std over folds; recall = pooled out-of-fold)
+======================================================================
+| Config | Model | Loss | Split | Accuracy | Balanced acc | Macro-F1 | R: abdomen of abn | R: discolored bod | R: external paras | R: healthy honey  | R: honey bee defo |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| effnet_ce_random | effnetv2s | ce | random | 98.68 ± 0.23 | 82.50 ± 1.53 | 83.26 ± 2.81 | 0.475 | 0.776 | 0.996 | 0.995 | 0.882 |
+| effnet_ce | effnetv2s | ce | group | 80.28 ± 22.55 | 64.08 ± 7.56 | 58.25 ± 20.00 | 0.275 | 0.857 | 0.342 | 0.989 | 0.888 |
+| effnet_cbfocal | effnetv2s | cb_focal | group | 77.05 ± 23.17 | 66.06 ± 6.66 | 57.34 ± 18.06 | 0.425 | 0.796 | 0.310 | 0.974 | 0.858 |
+| effnet_focal_minaug | effnetv2s | focal_minaug | group | 73.72 ± 30.03 | 59.52 ± 6.68 | 55.32 ± 16.79 | 0.250 | 0.714 | 0.127 | 0.995 | 0.704 |
+| resnet50_ce | resnet50 | ce | group | 79.07 ± 21.83 | 60.95 ± 11.85 | 56.30 ± 19.89 | 0.400 | 0.796 | 0.366 | 0.991 | 0.775 |
+| swin_t_ce | swin_t | ce | group | 81.28 ± 21.01 | 67.33 ± 8.70 | 60.99 ± 19.60 | 0.400 | 0.837 | 0.378 | 0.984 | 0.882 |
+
+saved -> /content/drive/MyDrive/bee_final/summary.md | summary.csv | cm_*.png | oof_*.csv
